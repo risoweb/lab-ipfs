@@ -1,6 +1,6 @@
 
 # Laboratório IPFS
-![Banner Laboratório IPFS](assets/banner-ipfs.png)
+![Banner Laboratório IPFS](06-assets/banner-ipfs.jpg)
 
 **Estudos práticos sobre IPFS, armazenamento distribuído e tecnologias P2P.**
 
